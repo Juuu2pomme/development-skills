@@ -1,0 +1,8 @@
+{
+  "name": "element-dev",
+  "version": "1.0.0",
+  "description": "Les briques internes du workflow de dev, appelées par le plugin dev. Masquées du menu /.",
+  "author": { "name": "Node Studio" },
+  "repository": "https://github.com/Juuu2pomme/nodestudio-skills",
+  "license": "MIT"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "nodestudio-skills",
+  "owner": { "name": "Node Studio" },
+  "description": "Un workflow de dev complet pour Claude Code, de l'interview au code testé. Adapté de mattpocock/skills par Node Studio.",
+  "plugins": [
+    {
+      "name": "dev",
+      "source": "./plugins/dev",
+      "description": "Les commandes du workflow dev : setup, interview, spec, tickets, code, review, retro et le reste.",
+      "category": "engineering"
+    },
+    {
+      "name": "element-dev",
+      "source": "./plugins/element-dev",
+      "description": "Les briques internes appelées par les commandes dev : grilling, domain-modeling, tdd, pr, codebase-design, research, writing-for-agents.",
+      "category": "engineering"
+    }
+  ]
+}
