@@ -1,4 +1,4 @@
-# nodestudio-skills
+# development-skills
 
 Fork adapté de mattpocock/skills, deux plugins : `plugins/dev` (commandes) et `plugins/element-dev` (briques, `user-invocable: false`).
 
