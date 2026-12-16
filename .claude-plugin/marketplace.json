@@ -1,5 +1,5 @@
 {
-  "name": "nodestudio-skills",
+  "name": "development-skills",
   "owner": { "name": "Node Studio" },
   "description": "Un workflow de dev complet pour Claude Code, de l'interview au code testé. Adapté de mattpocock/skills par Node Studio.",
   "plugins": [

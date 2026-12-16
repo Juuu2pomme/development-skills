@@ -3,6 +3,6 @@
   "version": "1.0.0",
   "description": "Les commandes du workflow de dev avec Claude Code : setup, interview, spec, tickets, code, review, retro. Nécessite le plugin element-dev.",
   "author": { "name": "Node Studio" },
-  "repository": "https://github.com/Juuu2pomme/nodestudio-skills",
+  "repository": "https://github.com/Juuu2pomme/development-skills",
   "license": "MIT"
 }

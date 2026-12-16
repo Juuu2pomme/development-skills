@@ -1,4 +1,4 @@
-# nodestudio-skills
+# development-skills
 
 Les skills de développement que nous utilisons tous les jours chez [Node Studio](https://nodestudio.io) avec Claude Code.
 
@@ -13,9 +13,9 @@ Le plus simple : donnez le lien de ce dépôt à Claude Code et demandez-lui de 
 ### 1. Récupérer les skills
 
 ```bash
-claude plugin marketplace add Juuu2pomme/nodestudio-skills
-claude plugin install dev@nodestudio-skills
-claude plugin install element-dev@nodestudio-skills
+claude plugin marketplace add Juuu2pomme/development-skills
+claude plugin install dev@development-skills
+claude plugin install element-dev@development-skills
 ```
 
 Ouvrez une nouvelle session Claude Code : les commandes apparaissent quand vous tapez `/dev:`.
@@ -23,7 +23,7 @@ Ouvrez une nouvelle session Claude Code : les commandes apparaissent quand vous 
 - **`dev`** : les commandes que vous lancez.
 - **`element-dev`** : les briques que ces commandes utilisent. Elles n'apparaissent pas dans le menu `/`.
 
-Pour mettre à jour : `claude plugin marketplace update nodestudio-skills`, puis une nouvelle session.
+Pour mettre à jour : `claude plugin marketplace update development-skills`, puis une nouvelle session.
 
 ### 2. Lancer `/dev:setup`
 
